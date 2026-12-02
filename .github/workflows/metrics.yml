@@ -67,6 +67,7 @@ jobs:
 
           # 💡 Coding habits and activity
           plugin_habits: true
+          plugin_habits_skipped: MusicNotification,FabricProxy-Lite,PCL.Core,baritone,FTB-Quests
           plugin_habits_from: 200
           plugin_habits_languages_limit: 0
           plugin_habits_charts: true
