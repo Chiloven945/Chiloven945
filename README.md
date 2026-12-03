@@ -39,7 +39,9 @@ You can know me more at the about page of my website: [https://chiloven.top/en/a
 
 ---
 
-#### GPG Public Key
+<details>
+
+<summary><h4>GPG Public Key</h4></summary>
 
 ```asc
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -95,3 +97,5 @@ b1Th
 =SqSi
 -----END PGP PUBLIC KEY BLOCK-----
 ```
+
+</details>
