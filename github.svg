@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -214,20 +214,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 65.2mb of code in 31021 edited files across 1261 commits</small>
+                <small>estimation from 67mb of code in 31445 edited files across 1268 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="124.75448091087245" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="124.75448091087245" y="0" width="120.08243619211088" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="244.8369171029833" y="0" width="64.43802337083532" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="309.2749404738186" y="0" width="62.64802213209847" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="371.92296260591706" y="0" width="42.59409133354898" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="414.517053939466" y="0" width="18.983194470009025" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="433.50024840947503" y="0" width="13.466748944154396" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="446.96699735362944" y="0" width="13.033002646370484" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="120.63733568403373" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="120.63733568403373" y="0" width="116.1194777044817" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="236.75681338851538" y="0" width="74.06376459159539" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="310.8205779801108" y="0" width="62.29856242718935" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="373.1191404073001" y="0" width="42.12108241255665" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="415.24022281985674" y="0" width="18.356711413595317" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="433.5969342334521" y="0" width="13.783096085461036" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="447.3800303189131" y="0" width="12.619969681086824" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -241,7 +241,7 @@
                             <small>
                                 <div>280k lines</div>
                                 <div>9.01 MB</div>
-                                <div>27.12%</div>
+                                <div>26.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -254,7 +254,7 @@
                             <small>
                                 <div>297k lines</div>
                                 <div>8.67 MB</div>
-                                <div>26.1%</div>
+                                <div>25.24%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -265,9 +265,9 @@
                                 Rust
                             </div>
                             <small>
-                                <div>165k lines</div>
-                                <div>4.65 MB</div>
-                                <div>14.01%</div>
+                                <div>201k lines</div>
+                                <div>5.53 MB</div>
+                                <div>16.1%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -278,9 +278,9 @@
                                 C#
                             </div>
                             <small>
-                                <div>159k lines</div>
-                                <div>4.53 MB</div>
-                                <div>13.62%</div>
+                                <div>164k lines</div>
+                                <div>4.65 MB</div>
+                                <div>13.54%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -291,9 +291,9 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>103k lines</div>
-                                <div>3.08 MB</div>
-                                <div>9.26%</div>
+                                <div>106k lines</div>
+                                <div>3.15 MB</div>
+                                <div>9.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -306,7 +306,7 @@
                             <small>
                                 <div>46k lines</div>
                                 <div>1.37 MB</div>
-                                <div>4.13%</div>
+                                <div>3.99%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -317,9 +317,9 @@
                                 TSX
                             </div>
                             <small>
-                                <div>40.9k lines</div>
-                                <div>972 kB</div>
-                                <div>2.93%</div>
+                                <div>42.8k lines</div>
+                                <div>1.03 MB</div>
+                                <div>3%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -331,8 +331,8 @@
                             </div>
                             <small>
                                 <div>22.2k lines</div>
-                                <div>941 kB</div>
-                                <div>2.83%</div>
+                                <div>942 kB</div>
+                                <div>2.74%</div>
                             </small>
                         </div>
                     </section>
@@ -2433,56 +2433,56 @@
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.386666666666667 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.476190476190476 329"/>
                                         <text x="60" y="60" dominant-baseline="central">❤️</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="133.79333333333332 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="129.8095238095238 329"/>
                                         <text x="60" y="60" dominant-baseline="central">👍</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="41.67333333333334 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="42.523809523809526 329"/>
                                         <text x="60" y="60" dominant-baseline="central">👎</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="57.02666666666667 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="58.19047619047619 329"/>
                                         <text x="60" y="60" dominant-baseline="central">😄</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.386666666666667 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.476190476190476 329"/>
                                         <text x="60" y="60" dominant-baseline="central">😕</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="76.76666666666667 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="78.33333333333333 329"/>
                                         <text x="60" y="60" dominant-baseline="central">👀</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="6.58 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="6.7142857142857135 329"/>
                                         <text x="60" y="60" dominant-baseline="central">🚀</text>
                                     </svg>
                                 </div>
                                 <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
                                         <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.386666666666667 329"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="4.476190476190476 329"/>
                                         <text x="60" y="60" dominant-baseline="central">🎉</text>
                                     </svg>
                                 </div>
@@ -2493,7 +2493,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Dec 2026, 13:28:41 (timezone Asia/Chongqing) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 30 Dec 2026, 23:52:48 (timezone Asia/Chongqing) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
